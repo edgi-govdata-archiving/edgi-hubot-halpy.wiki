@@ -4,7 +4,7 @@ This a place to document the features we've added to our chatbot, halpy.
 
 In real life, doing and teaching are so intertwined that we don't really think about it. If I do a thing for you, then you automatically see how I do it, and can maybe do it for yourself next time.
 
-In many online spaces like chat, we lose some of this. When someone goes off in the real world and performs a task, we don't see how it happened. We just know they went quiet for awhile, and then came back and told us it was done.
+In many online spaces like chat, it's a little more tricksy. We lose some of this doing-teaching'ness. When someone goes off in the real world and performs a task, we don't see how it happened. We just know they went quiet for awhile, and then came back and told us it was done.
 
 The above is a common problem a tech companies, particularly those involving lots of remote work. They've developed some thinking around this dilemma. The term they use is "ChatOps", short for "chat operations".
 
