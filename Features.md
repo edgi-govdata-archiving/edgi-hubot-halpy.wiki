@@ -2,7 +2,7 @@ This a place to document the features we've added to our chatbot, halpy.
 
 # Philosophy
 
-In real life, doing and teaching are so intertwined that we don't really think about it. If I do a thing for you, you see how I do it, and can maybe do it for yourself next time.
+In real life, doing and teaching are so intertwined that we don't really think about it. If I do a thing for you, then you automatically see how I do it, and can maybe do it for yourself next time.
 
 In many online spaces like chat, we lose some of this. When someone goes off in the real world and performs a task, we don't see how it happened. We just know they went quiet for awhile, and then came back and told us it was done.
 
