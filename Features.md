@@ -18,7 +18,7 @@ And that's really what ChatOps is about: Pulling mission critical actions back i
 
 You can talk to halpy in a few ways:
 1. **Publicly** in channel: `halpy <command>`
-    * This is best for when others might benefit from seeing the command, via either the **what** or the **how**: The _what_ being "the information halpy will reply with", and the _how_ being "how we got halpy to do it". If you think either of those might be useful, please do feel free to address halpy publicly! Yay teaching!
+    * This is best for when others might benefit from seeing the command, via teaching either the **what** or the **how**: The _what_ being "the information halpy will reply with", and the _how_ being "how we got halpy to do it". If you think either of those might be useful, please do feel free to address halpy publicly! Yay teaching!
 2. **Direct message.** This can be helpful if you need info, but don't think it would contribute to group discussion. This can be done in two ways:
     1. within direct message pane: `<command>`
         * when you're already talking to halpy, no need to address zir -- just use the commands directly!
