@@ -43,3 +43,9 @@ Example:
 ```
 
 Factoids are little pieces of information that halpy keeps in zir brain. These bits of information can be anything: links, acronyms, jargon, or whatever. Each factoid gets saved with a key that can be used to retrieve it.
+
+## RSS Feeds
+
+* per-channel
+* anyone can add or remove
+* works great for Google Alerts (which can be created as RSS feeds)
