@@ -49,3 +49,4 @@ Factoids are little pieces of information that halpy keeps in zir brain. These b
 * per-channel
 * anyone can add or remove
 * works great for Google Alerts (which can be created as RSS feeds)
+* mention `:spam:` emoji as an idea for a convention to tersely express thought that an auto-posted message is too noisy
