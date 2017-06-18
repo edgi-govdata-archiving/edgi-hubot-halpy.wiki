@@ -32,7 +32,7 @@ You can filter results with `halpy help <some filter>`
 
 Factoids are little pieces of information that halpy can file away under a specific heading. These bits of information can be anything: links, acronyms, jargon, or whatever. Halpy can recall the information when he sees a message in chat in the format `!<heading>`.
 
-You can see all the commands for managing factoids via: `@halpy help factoid`
+To explore commands: `@halpy help factoid`
 
 Sample Usage:
 ```
@@ -61,7 +61,7 @@ newbob: oh! thanks!
 
 Halpy has the ability to watch RSS feeds, and drop a notification in chat when new items are added. 
 
-To see all the commands for how to add/remove RSS feeds from the watch list, use the command `@halpy help rss`
+To explore commands: `@halpy help rss`
 
 #### Tips
 
@@ -74,4 +74,6 @@ To see all the commands for how to add/remove RSS feeds from the watch list, use
 
 We use Zoom to host most meetings. Compared to Google Hangouts, this allows us both to have more participants, and also allow people to easily call in by phone.
 
-To make hosting Zoom meetings easier, we've added a command. You can see how it works with: `@halpy help zoom`
+To make hosting Zoom meetings easier, we've added a command.
+
+To explore commands: `@halpy help zoom`
