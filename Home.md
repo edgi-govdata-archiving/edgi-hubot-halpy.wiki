@@ -1,4 +1,4 @@
-We use a chatbot to make certain obscure tasks more accessible to every member of our Slack team. Our chatbot's name is **halpy**. You can also read more about [[our chatbot philosophy|Philosophy]].
+We use a chatbot to make certain obscure tasks more accessible to every member of our Slack team. Our chatbot's name is **halpy**. Please feel free to read more about [[our chatbot philosophy|Philosophy]].
 
 ## Talking to halpy
 
