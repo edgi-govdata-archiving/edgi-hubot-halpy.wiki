@@ -1,5 +1,3 @@
-This a place to document the features we've added to our chatbot, halpy.
-
 We use a chatbot to make certain obscure tasks more accessible to every member of our Slack team. Our chatbot's name is **halpy**. You can also read more about [[our chatbot philosophy|Philosophy]].
 
 # Talking to halpy
