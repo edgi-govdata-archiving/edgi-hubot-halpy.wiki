@@ -45,7 +45,8 @@ halpy: Matched the following factoids: *!edgi protocol*, *!protocol*
 
 ...
 
-alice: We've submitted some changes to the EDGI protocol, and it would be really nice to get some feedback before SC
+alice: we've submitted some changes to the EDGI protocol
+alice: it would be really nice to get some feedback before SC
 newbob: Great! Where do I find that? And what's SC stand for?
 alice: !protocol
 halpy: https://docs.google.com/document/d/1ji0KcSpBvaxceFAsC6uMsX9A-utiyTVPQUow9v0Oq4o/edit
