@@ -11,6 +11,11 @@ You can talk to halpy in a few ways:
     2. from a public channel: `/msg halpy <command>
         * This saves you having to leave the channel.
 
+Like any Slack user, Halpy can see all conversations, but mostly knows how to respond to specific requests addressed to him, known as **commands**. He may also have other features that allow him to leap into action without an explicit command. These can include:
+
+* **notifications** of external events, like an update to a Freedom of Information request, or a submission of a contact form.
+* adding helpful context to something he overhears in a chat room, like a link shared.
+
 # Features
 
 ## Help
