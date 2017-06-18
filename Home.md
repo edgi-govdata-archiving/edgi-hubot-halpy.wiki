@@ -55,11 +55,23 @@ halpy: steering committee or sierra club
 newbob: oh! thanks!
 ```
 
-Factoids are little pieces of information that halpy keeps in zir brain. These bits of information can be anything: links, acronyms, jargon, or whatever. Each factoid gets saved with a key that can be used to retrieve it.
+### RSS
 
-## RSS
+[RSS](https://en.wikipedia.org/wiki/RSS) is a web standard for "feeds" of information. It was designed for blogs and news sites, but RSS feeds are often provided for search results or other services that use lists. For example, Google Alerts can be set up to generate an RSS feed. There are also tools that can turn website changes into RSS feeds.
 
-* per-channel
-* anyone can add or remove
-* works great for Google Alerts (which can be created as RSS feeds)
-* mention `:spam:` emoji as an idea for a convention to tersely express thought that an auto-posted message is too noisy
+Halpy has the ability to watch RSS feeds, and drop a notification in chat when new items are added. 
+
+To see all the commands for how to add/remove RSS feeds from the watch list, use the command `@halpy help rss`
+
+#### Tips
+
+* watch lists are per-channel
+* anyone can add/remove RSS feeds from watch list
+* works particularly well for Google Alerts!
+* Tag a post with the `:spam:` emoji if you find auto-posted items to be too noisy.
+
+### Zoom Meetings
+
+We use Zoom to host most meetings. Compared to Google Hangouts, this allows us both to have more participants, and also allow people to easily call in by phone.
+
+To make hosting Zoom meetings easier, we've added a command. You can see how it works with: `@halpy help zoom`
