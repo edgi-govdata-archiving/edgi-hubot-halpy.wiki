@@ -74,6 +74,6 @@ To explore commands: `@halpy help rss`
 
 We use Zoom to host most meetings. Compared to Google Hangouts, this allows us both to have more participants, and also allow people to easily call in by phone.
 
-To make hosting Zoom meetings easier, we've added a command.
+To make hosting Zoom meetings easier, we've added a command. Your meetings **can be recorded**, if you prefer.
 
 To explore commands: `@halpy help zoom`
