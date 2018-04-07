@@ -8,7 +8,7 @@ You can talk to halpy in a few ways:
 2. **Direct message.** This can be helpful if you need info, but don't think it would contribute to group discussion. This can be done in two ways:
     1. within direct message pane: `<command>`
         * when you're already talking to halpy, no need to address zir -- just use the commands directly!
-    2. from a public channel: `/msg halpy <command>
+    2. from a public channel: `/msg halpy <command>`
         * This saves you having to leave the channel.
 
 *Note:* For the purposes of this document, we'll assume you're talking to halpy publicly in channel.
